@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import ChristmasStudio from "./ChristmasStudio";
 
 export const metadata: Metadata = {
-  title: "SurbhiLand - A little winter wonderland",
+  title: "Nepal - A little winter wonderland",
   description: "A personal Christmas wonderland with sparkling lights, snowfall and a tree you can decorate.",
 };
 
